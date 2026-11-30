@@ -28534,5 +28534,258 @@
     "genre": "Movies & TV",
     "releaseYear": 2027,
     "releaseMonth": 4
+  },
+  {
+    "id": "sw-1011010951",
+    "franchise": "star-wars",
+    "name": "Star Wars Retro Collection Ben (Obi-Wan) Kenobi, Star Wars: A New Hope Action Figure",
+    "category": "Retro Collection",
+    "year": 2026,
+    "scale": "3.75\"",
+    "manufacturer": "Hasbro",
+    "series": "Retro Collection",
+    "character": "Ben (Obi-Wan) Kenobi",
+    "vehicleOrPlayset": false,
+    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_8930ab7f-d99d-4f58-bcf3-62ae0b05da51",
+    "owned": false,
+    "wishlist": false,
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "updatedAt": "2026-11-30T00:00:00.000Z",
+    "sku": "1011010951",
+    "accessories": [
+      "Retractable Lightsaber"
+    ],
+    "gallery": [
+      "https://target.scene7.com/is/image/Target/GUEST_8930ab7f-d99d-4f58-bcf3-62ae0b05da51",
+      "https://target.scene7.com/is/image/Target/GUEST_97484512-1706-4fa3-aa4c-684a1559d7eb",
+      "https://target.scene7.com/is/image/Target/GUEST_cf2b1153-f8a7-4ade-9615-496ce502ad4a",
+      "https://target.scene7.com/is/image/Target/GUEST_80083e47-f616-4166-b1f4-12981921e260",
+      "https://target.scene7.com/is/image/Target/GUEST_180c0a59-be4c-4764-83d3-06095f3747ad",
+      "https://target.scene7.com/is/image/Target/GUEST_850edce7-b759-4c84-aeba-1c101bfaf386"
+    ],
+    "productUrl": "https://www.target.com/p/star-wars-retro-collection-ben-obi-wan-kenobi-star-wars-a-new-hope-action-figure/-/A-1011010951",
+    "source": "target.com",
+    "features": [
+      "CELEBRATE THE 50TH ANNIVERSARY OF EPISODE IV: This Obi-Wan Kenobi figure is inspired by the original trilogy -- a great gift for Star Wars\u2122 fans ages 4 and up",
+      "CHARACTER-INSPIRED ACCESSORY: Pose out Obi-Wan with the included retractable Lightsaber\u2122 accessory"
+    ],
+    "description": "In the wake of a Tusken Raider attack on Tatooine, old Ben Kenobi revealed his true identity as Jedi Master Obi-Wan -- and his goal to train Luke in the ways of the Force",
+    "brand": "Star Wars",
+    "line": "Retro Collection",
+    "productType": "Action Figure",
+    "genre": "Movies & TV",
+    "releaseYear": 2027,
+    "releaseMonth": 1
+  },
+  {
+    "id": "sw-1011010919",
+    "franchise": "star-wars",
+    "name": "Star Wars Retro Collection Han Solo, Star Wars: A New Hope Action Figure",
+    "category": "Retro Collection",
+    "year": 2026,
+    "scale": "3.75\"",
+    "manufacturer": "Hasbro",
+    "series": "Retro Collection",
+    "character": "Han Solo",
+    "vehicleOrPlayset": false,
+    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_18492630-334a-4b92-be3c-1fe842885692",
+    "owned": false,
+    "wishlist": false,
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "updatedAt": "2026-11-30T00:00:00.000Z",
+    "sku": "1011010919",
+    "accessories": [
+      "Blaster"
+    ],
+    "gallery": [
+      "https://target.scene7.com/is/image/Target/GUEST_18492630-334a-4b92-be3c-1fe842885692",
+      "https://target.scene7.com/is/image/Target/GUEST_cdf36c6b-11c1-43f5-b668-f1fb211c66ac",
+      "https://target.scene7.com/is/image/Target/GUEST_23dc8e01-eeb7-4f0b-9de9-3d9b05d1f031",
+      "https://target.scene7.com/is/image/Target/GUEST_595eadf8-9dfb-4b7c-abfd-b63472357ad0",
+      "https://target.scene7.com/is/image/Target/GUEST_a46f1a6c-54f3-4cf8-8fc1-aa8e9d0a3b18",
+      "https://target.scene7.com/is/image/Target/GUEST_518db467-6cf0-45d9-a7d0-3b8797f14924"
+    ],
+    "productUrl": "https://www.target.com/p/star-wars-retro-collection-han-solo-star-wars-a-new-hope-action-figure/-/A-1011010919",
+    "source": "target.com",
+    "features": [
+      "CELEBRATE THE 50TH ANNIVERSARY OF EPISODE IV: This Han Solo figure is inspired by the original trilogy -- a great gift for Star Wars\u2122 fans ages 4 and up",
+      "CHARACTER-INSPIRED ACCESSORY: Pose out Han Solo with the included blaster accessory"
+    ],
+    "description": "Deep in debt to crime lord Jabba the Hutt, Han Solo, alongside his companion Chewbacca, accepted a job to provide a pair of mysterious strangers passage to Alderaan -- and it became a rescue mission",
+    "brand": "Star Wars",
+    "line": "Retro Collection",
+    "productType": "Action Figure",
+    "genre": "Movies & TV",
+    "releaseYear": 2027,
+    "releaseMonth": 1
+  },
+  {
+    "id": "sw-1011010991",
+    "franchise": "star-wars",
+    "name": "Star Wars Retro Collection Chewbacca, Star Wars: A New Hope Action Figure",
+    "category": "Retro Collection",
+    "year": 2026,
+    "scale": "3.75\"",
+    "manufacturer": "Hasbro",
+    "series": "Retro Collection",
+    "character": "Chewbacca",
+    "vehicleOrPlayset": false,
+    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_177b98da-105b-4122-93e6-d72f60a2da43",
+    "owned": false,
+    "wishlist": false,
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "updatedAt": "2026-11-30T00:00:00.000Z",
+    "sku": "1011010991",
+    "accessories": [
+      "Blaster",
+      "Bowcaster"
+    ],
+    "gallery": [
+      "https://target.scene7.com/is/image/Target/GUEST_177b98da-105b-4122-93e6-d72f60a2da43",
+      "https://target.scene7.com/is/image/Target/GUEST_688eccae-1309-4d89-ba72-10dc8513b2a4",
+      "https://target.scene7.com/is/image/Target/GUEST_5cc7f1bb-85ee-444c-a357-2335351516db",
+      "https://target.scene7.com/is/image/Target/GUEST_348ba224-f083-4194-abb1-79637d02fb2f",
+      "https://target.scene7.com/is/image/Target/GUEST_e11f9e8a-bc88-4a7b-b80a-1a9a8dc9f593",
+      "https://target.scene7.com/is/image/Target/GUEST_55d3d5fd-151e-477c-bb28-04b57b86a915"
+    ],
+    "productUrl": "https://www.target.com/p/star-wars-retro-collection-chewbacca-star-wars-a-new-hope-action-figure/-/A-1011010991",
+    "source": "target.com",
+    "features": [
+      "CELEBRATE THE 50TH ANNIVERSARY OF EPISODE IV: This Chewbacca figure is inspired by the original trilogy -- a great gift for Star Wars\u2122 fans ages 4 and up",
+      "CHARACTER-INSPIRED ACCESSORY: Pose out Chewbacca with the included blaster and bowcaster accessories"
+    ],
+    "description": "Chewbacca earned a living as a smuggler with his roguish friend Han Solo -- until a Jedi approached him at the Mos Eisley cantina with a unique opportunity",
+    "brand": "Star Wars",
+    "line": "Retro Collection",
+    "productType": "Action Figure",
+    "genre": "Movies & TV",
+    "releaseYear": 2027,
+    "releaseMonth": 1
+  },
+  {
+    "id": "sw-1011010952",
+    "franchise": "star-wars",
+    "name": "Star Wars Retro Collection Princess Leia Organa, Star Wars: A New Hope Action Figure",
+    "category": "Retro Collection",
+    "year": 2026,
+    "scale": "3.75\"",
+    "manufacturer": "Hasbro",
+    "series": "Retro Collection",
+    "character": "Princess Leia Organa",
+    "vehicleOrPlayset": false,
+    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_4894e084-8bc5-4a25-907d-70da8745c15f",
+    "owned": false,
+    "wishlist": false,
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "updatedAt": "2026-11-30T00:00:00.000Z",
+    "sku": "1011010952",
+    "accessories": [
+      "Blaster"
+    ],
+    "gallery": [
+      "https://target.scene7.com/is/image/Target/GUEST_4894e084-8bc5-4a25-907d-70da8745c15f",
+      "https://target.scene7.com/is/image/Target/GUEST_f0f43cb0-3516-4df7-a983-f58909de8114",
+      "https://target.scene7.com/is/image/Target/GUEST_70927611-fca3-4066-9a31-ed9aabe968af",
+      "https://target.scene7.com/is/image/Target/GUEST_6795bf78-fbd4-4a6d-80ba-1bcc00b1795d",
+      "https://target.scene7.com/is/image/Target/GUEST_43b425b9-eecf-428d-ab98-3455b6e9611c",
+      "https://target.scene7.com/is/image/Target/GUEST_e8622097-101b-4f75-a6ea-cca4f5d305cd"
+    ],
+    "productUrl": "https://www.target.com/p/star-wars-retro-collection-princess-leia-organa-star-wars-a-new-hope-action-figure/-/A-1011010952",
+    "source": "target.com",
+    "features": [
+      "CELEBRATE THE 50TH ANNIVERSARY OF EPISODE IV: This Princess Leia figure is inspired by the original trilogy -- a great gift for Star Wars\u2122 fans ages 4 and up",
+      "CHARACTER-INSPIRED ACCESSORY: Pose out Leia with the included blaster accessory"
+    ],
+    "description": "Princess Leia managed to hide the Death Star schematics and a message in the droid R2-D2 when her ship was boarded by Darth Vader and Imperial forces",
+    "brand": "Star Wars",
+    "line": "Retro Collection",
+    "productType": "Action Figure",
+    "genre": "Movies & TV",
+    "releaseYear": 2027,
+    "releaseMonth": 1
+  },
+  {
+    "id": "sw-1011010920",
+    "franchise": "star-wars",
+    "name": "Star Wars Retro Collection Luke Skywalker, Star Wars: A New Hope Action Figure",
+    "category": "Retro Collection",
+    "year": 2026,
+    "scale": "3.75\"",
+    "manufacturer": "Hasbro",
+    "series": "Retro Collection",
+    "character": "Luke Skywalker",
+    "vehicleOrPlayset": false,
+    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_7eec6480-d3fb-4b1e-8245-23e2c64053c1",
+    "owned": false,
+    "wishlist": false,
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "updatedAt": "2026-11-30T00:00:00.000Z",
+    "sku": "1011010920",
+    "accessories": [
+      "Retractable Lightsaber"
+    ],
+    "gallery": [
+      "https://target.scene7.com/is/image/Target/GUEST_7eec6480-d3fb-4b1e-8245-23e2c64053c1",
+      "https://target.scene7.com/is/image/Target/GUEST_609dee8f-bce1-4e81-900b-58ffc47a6f29",
+      "https://target.scene7.com/is/image/Target/GUEST_470e6e09-f133-4db8-b103-8bcf30f6e849",
+      "https://target.scene7.com/is/image/Target/GUEST_319daf1b-60ee-46a0-bd41-f99392c3a273",
+      "https://target.scene7.com/is/image/Target/GUEST_eebc3e35-08cc-404b-93bd-14f442c5d261",
+      "https://target.scene7.com/is/image/Target/GUEST_d1092cf4-54af-4b02-b49f-458847fbf103"
+    ],
+    "productUrl": "https://www.target.com/p/star-wars-retro-collection-luke-skywalker-star-wars-a-new-hope-action-figure/-/A-1011010920",
+    "source": "target.com",
+    "features": [
+      "CELEBRATE THE 50TH ANNIVERSARY OF EPISODE IV: This Luke Skywalker figure is inspired by the original trilogy -- a great gift for Star Wars\u2122 fans ages 4 and up",
+      "CHARACTER-INSPIRED ACCESSORY: Pose out Luke with the included retractable Lightsaber\u2122 accessory"
+    ],
+    "description": "Farmboy Luke Skywalker embarks on a journey to leave Tatooine, vowing to learn the ways of the Force, and become a Jedi like his father",
+    "brand": "Star Wars",
+    "line": "Retro Collection",
+    "productType": "Action Figure",
+    "genre": "Movies & TV",
+    "releaseYear": 2027,
+    "releaseMonth": 1
+  },
+  {
+    "id": "sw-1011010928",
+    "franchise": "star-wars",
+    "name": "Star Wars Retro Collection Darth Vader, Star Wars: A New Hope Action Figure",
+    "category": "Retro Collection",
+    "year": 2026,
+    "scale": "3.75\"",
+    "manufacturer": "Hasbro",
+    "series": "Retro Collection",
+    "character": "Darth Vader",
+    "vehicleOrPlayset": false,
+    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_1c47263f-f5bc-45f5-8863-c8a859ecd56e",
+    "owned": false,
+    "wishlist": false,
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "updatedAt": "2026-11-30T00:00:00.000Z",
+    "sku": "1011010928",
+    "accessories": [
+      "Retractable Lightsaber"
+    ],
+    "gallery": [
+      "https://target.scene7.com/is/image/Target/GUEST_1c47263f-f5bc-45f5-8863-c8a859ecd56e",
+      "https://target.scene7.com/is/image/Target/GUEST_ef2659a4-65f2-41da-9232-b975cb3c2484",
+      "https://target.scene7.com/is/image/Target/GUEST_d204c829-19f8-4f90-8060-33cf49c29398",
+      "https://target.scene7.com/is/image/Target/GUEST_66fff179-80a4-4b8b-a72c-bc6c4bf67ece",
+      "https://target.scene7.com/is/image/Target/GUEST_6c8944ab-bf66-4c71-a5ee-8c16d58085c2",
+      "https://target.scene7.com/is/image/Target/GUEST_511ca5c9-65ae-493a-a78c-f806e242dfa0"
+    ],
+    "productUrl": "https://www.target.com/p/star-wars-retro-collection-darth-vader-star-wars-a-new-hope-action-figure/-/A-1011010928",
+    "source": "target.com",
+    "features": [
+      "CELEBRATE THE 50TH ANNIVERSARY OF EPISODE IV: This Darth Vader figure is inspired by the original trilogy -- a great gift for Star Wars\u2122 fans ages 4 and up",
+      "CHARACTER-INSPIRED ACCESSORY: Pose out the Sith Lord with the included retractable Lightsaber\u2122 accessory"
+    ],
+    "description": "Upon the Rebels\u2019 theft of schematics for the Empire\u2019s ultimate weapon, the moon-sized Death Star, Darth Vader sought to recover the stolen plans and find the location of the Rebel base",
+    "brand": "Star Wars",
+    "line": "Retro Collection",
+    "productType": "Action Figure",
+    "genre": "Movies & TV",
+    "releaseYear": 2027,
+    "releaseMonth": 1
   }
 ]
