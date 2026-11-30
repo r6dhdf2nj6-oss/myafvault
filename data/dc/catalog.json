@@ -55332,5 +55332,48 @@
     ],
     "productUrl": "https://mcfarlane.runfair.com/en-US/us/clock-king-dc-multiverse-mcfarlane-collector-edition-platinum",
     "source": "mcfarlane.com"
+  },
+  {
+    "id": "mcf-beast-boy-one-year-later-gold-label",
+    "name": "Beast Boy (One Year Later) Gold Label 7\" Figure",
+    "character": "Beast Boy",
+    "brand": "DC Multiverse",
+    "category": "Gold Label",
+    "line": "Gold Label",
+    "scale": "7\"",
+    "productType": "Action Figure",
+    "genre": "Comics",
+    "series": "One Year Later",
+    "releaseYear": 2026,
+    "sku": "17727",
+    "description": "Beast Boy (One Year Later) Gold Label 7\" Figure. McFarlane Toys DC Multiverse Gold Label (model 17727). Store SKU DC-OYL-Beast-Boy-GL-673. $26.99 at McFarlane Toys Store (listed November 27, 2026; sold out at the store).",
+    "features": [
+      "Incredibly detailed 7\" scale figure based on the DC MULTIVERSE.",
+      "Designed with Ultra Articulation with up to 22 moving parts for full range of posing and play.",
+      "Accessories included.",
+      "Also includes a collectible art card with character art on the front and character biography on the back."
+    ],
+    "accessories": [
+      "collectible art card"
+    ],
+    "imageUrl": "https://cdn11.bigcommerce.com/s-hlbgbzrg7y/images/stencil/1280x1280/products/4082/39228/Beast_Boy_-_GL_One_Year_Later__76456.1794253517.1280.1280__97914.1795799636.jpg?c=1",
+    "gallery": [
+      "https://cdn11.bigcommerce.com/s-hlbgbzrg7y/images/stencil/1280x1280/products/4082/39228/Beast_Boy_-_GL_One_Year_Later__76456.1794253517.1280.1280__97914.1795799636.jpg?c=1",
+      "https://cdn11.bigcommerce.com/s-hlbgbzrg7y/images/stencil/1280x1280/products/4082/39227/17727_01_NL__08847.1794253518.1280.1280__68674.1795799636.jpg?c=1",
+      "https://cdn11.bigcommerce.com/s-hlbgbzrg7y/images/stencil/1280x1280/products/4082/39229/17727_02_NL__37142.1794253519.1280.1280__96126.1795799636.jpg?c=1",
+      "https://cdn11.bigcommerce.com/s-hlbgbzrg7y/images/stencil/1280x1280/products/4082/39230/17727_03_NL__00554.1794253519.1280.1280__21709.1795799636.jpg?c=1",
+      "https://cdn11.bigcommerce.com/s-hlbgbzrg7y/images/stencil/1280x1280/products/4082/39231/17727_07_NL__25851.1794253520.1280.1280__83345.1795799636.jpg?c=1"
+    ],
+    "productUrl": "https://mcfarlanetoysstore.com/beast-boy-one-year-later-gold-label-7-figure/",
+    "source": "mcfarlanetoysstore.com",
+    "releaseMonth": null,
+    "franchise": "dc",
+    "year": 2026,
+    "manufacturer": "McFarlane Toys",
+    "vehicleOrPlayset": false,
+    "owned": false,
+    "wishlist": false,
+    "createdAt": "2026-11-30T16:41:52.000Z",
+    "updatedAt": "2026-11-30T16:41:52.000Z"
   }
 ]
